@@ -4,11 +4,11 @@ Welcome to the ChoreCenter wiki!
 
 Thanks for joining Chore Center! We're excited to have you here. Here's a simple guide to take you through the setup process.
 
-1. Both the parent and kid need to download the Chore Center app from the Google Play store.
+1. Both the parent and kid need to download the Chore Center app, by downloading and running our apk! (link here).
 
-2. The parent and kid will sign in on their own separate Google accounts.
+2. The parent and kid will sign in. We offer support for separate google accounts, or one can be shared between parent and child.
 
-3. The parent will receive a parent code - send this to your kid!
+3. The parent will receive a parent code - send this to your kid! Additionally, this parent code can be shared, supporting multiple children after they sign up.
 
 4. Once the kid enters their code, your accounts are linked together!
 
