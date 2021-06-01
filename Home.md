@@ -4,7 +4,7 @@ Welcome to the ChoreCenter wiki!
 
 Thanks for joining Chore Center! We're excited to have you here. Here's a simple guide to take you through the setup process.
 
-1. Both the parent and kid need to download the Chore Center app, by downloading and installing our APK! [link here](https://github.com/yaretzj/ChoreCenter/releases/tag/v1.0.1).
+1. Both the parent and kid need to download the Chore Center app, by downloading and installing our APK! [link here](https://github.com/yaretzj/ChoreCenter/releases/tag/v1.0.2).
 
 2. The parent and kid will sign in. We offer support for separate google accounts, or one can be shared between parent and child.
 
